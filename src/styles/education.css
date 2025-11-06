@@ -1,0 +1,151 @@
+
+.educationSection {
+    border-radius: 15px;
+    min-width: 450px;
+    max-width: 550px;
+    min-height: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(87, 84, 84);
+    color: white;
+    transition: transform 0.2s ease;
+    box-shadow: 0 8px 12px -4px rgb(0, 0, 0)
+}
+
+.educationSection:hover {
+    transform: scale(1.05);
+    z-index: 10;
+    cursor: pointer;
+}
+
+.educationHeader {
+    width: 100%;
+    text-align: center;
+}
+
+.schoolNames:empty {
+    border: none;
+    background: none;
+    margin: 0;
+}
+
+.schoolNames {
+    margin: 10px;
+    text-align: center;
+
+}
+
+.school-summary {
+    background-color: rgb(37, 36, 36);
+    border: white;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    padding: 5px;
+    min-width: 100px;
+}
+
+.school-summary:hover {
+    background-color: gray;
+}
+
+.school-summary:active {
+    transform: scale(0.95);
+}
+
+.school {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    padding-bottom: 20px;
+    gap: 5px;
+    margin-top: 20px;
+}
+
+.addSchoolBtn {
+    border: none;
+    border-radius: 15px;
+    min-width: 100px;
+    height: 40px;
+    box-shadow: 0 5px #898989;
+    font-size: 0.9rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.addSchoolBtn:hover {
+    cursor: pointer;
+    background-color: lightgray;
+}
+
+.addSchoolBtn:active {
+    transform: translateY(5px);
+    box-shadow: 0 2px #3e3e3e;
+}
+
+
+input:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.school label {
+    font-size: 1.2rem;
+}
+
+.school input {
+    min-width: 200px;
+    min-height: 30px;
+    background-color: rgb(216, 216, 216);
+    box-shadow: inset 2px 2px 5px rgba(0,0,0,0.2),
+    inset -2px -2px 5px rgba(255,255,255,0.7);
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.cancelBtn {
+    border: none;
+    border-radius: 15px;
+    min-width: 100px;
+    height: 40px;
+    background-color: salmon;
+    box-shadow: 0 5px #731d1d;
+    font-size: 0.9rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.cancelBtn:hover {
+    cursor: pointer;
+    background-color: rgb(249, 59, 59);
+}
+
+.cancelBtn:active {
+    transform: translateY(5px);
+    box-shadow: 0 2px #3e3e3e;
+}
+
+.saveBtn {
+    border: none;
+    border-radius: 15px;
+    min-width: 100px;
+    height: 40px;
+    background-color: lightgreen;
+    box-shadow: 0 5px rgb(3, 85, 3);
+    font-size: 0.9rem;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.saveBtn:hover {
+    cursor: pointer;
+    background-color: rgb(46, 203, 46);
+}
+
+.saveBtn:active {
+    transform: translateY(5px);
+    box-shadow: 0 2px #3e3e3e;
+}
